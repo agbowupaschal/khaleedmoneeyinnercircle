@@ -1,0 +1,101 @@
+body {
+  background-color: #f7f0f0;
+}
+
+.head {
+  width: 390px;
+  height: 40px;
+  margin-bottom: 15px;
+  margin-bottom: 0px;
+  text-align: center;
+  position:sticky ;
+}
+
+
+
+.about{
+  display:inline-block;
+  width: 300px;
+  margin-left: 80px;
+  font-size: 14px;
+}
+.khaleed_logo {
+  display: inline-block;
+  width: 65px;
+  
+  
+}
+h4 {
+  display: block;
+  margin-left: 30px;
+  color:#d65555 ;
+}
+.fa-solid.fa-handshake {
+  color:#d65555;
+  
+}
+.meet {
+  display: inline-block;
+  margin-top: 20px;
+}
+ .icon {
+   margin-left: 30px;
+   display: inline;
+ }
+ .meet_text {
+   display: inline-block;
+   margin-left:12px;
+   font-size: 20px;
+   font-family: Georgia;
+   font-weight: solid;
+ }
+ .about_khaleed {
+   margin-left: 80px;
+   font-size: 14px;
+ }
+ .k {
+   display: inline;
+   font-size:20px ;
+   color: #d65555;
+   font-family: Times New Roman;
+ }
+ .image {
+   display: inline-block;
+   margin-left: 80px;
+ }
+ .img {
+   width: 250px;
+   border-radius: 7px;
+ }
+ .fa-solid.fa-rocket {
+   color: #d65555;
+ }
+ .we {
+   margin-left: 80px;
+   font-size: 14px;
+ }
+ .plan {
+   display: inline-block;
+   margin-left:12px;
+   font-size: 20px;
+   font-family: Georgia;
+   font-weight: solid;
+ }
+ .join {
+   display: block;
+   text-align: center;
+ }
+ button {
+   background-color: #d65555;
+   color: white;
+   font-weight: solid;
+   font-size: 15px;
+   width: 90px;
+   height: 40px;
+   border: 1px solid white;
+   border-radius: 12px 12px 0px 12px;
+ }
+   footer {
+     text-align: center;
+     color: #d65555;
+   }

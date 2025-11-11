@@ -1,0 +1,334 @@
+body {
+  background-color: #f7f0f0;
+}
+  .head {
+  width: 390px;
+  height: 40px;
+  margin-bottom: 15px;
+  margin-bottom: 0px;
+  text-align: center;
+  position:sticky ;
+}
+
+.khaleed_logo {
+  display: inline-block;
+  width: 65px;
+  
+}
+
+.main_container{
+  background-color: white;
+  display:block;
+  border:1px solid white;
+  height: 530px;
+  width: 300px;
+margin:0 auto;
+padding: 20px;
+margin-top: 70px;
+border-radius: 12px;
+box-shadow: 0.1px 0.1px 2px #ecebeb;
+}
+@keyframes bounce {
+  0% { transform: scale(1.05); }
+  
+}
+.main_container {
+  animation: bounce 1.5s infinite ease-in-out;
+}
+.plan{
+  display: inline-block;
+  }
+  
+.plan p {
+  display: inline-block;
+  font-family: Monospace;
+  font-size: 15px;
+  
+}
+.price {
+    display: inline-block;
+}
+.price p {
+    display: inline-block;
+  font-size: 23px;
+  color: red;
+  font-weight: solid;
+  margin-top: 2px;
+  font-family: Arial;
+}
+.red {
+  
+  border: none;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    red,
+    red,
+    transparent
+  );
+  position: relative;
+}
+
+.blue {
+  
+  border: none;
+  height:2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    blue,
+    blue,
+    transparent
+  );
+  position: relative;
+}
+li {
+  padding: 15px;
+  font-size: 12px;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+i {
+  margin-right:10px;
+}
+.what {
+  display: inline-block;
+  margin-bottom: 30px;
+}
+.fa-solid.fa-web-awesome {
+  color: red;
+}
+.choose {
+  display: block;
+margin-left:20px;
+}
+.choose button {
+     background-color: red;
+   color: white;
+   font-weight: solid;
+   font-size: 12px;
+   width: 150px;
+   height: 60px;
+   border: 1px solid white;
+   border-radius: 15px 15px 0px 15px;
+}
+/*popular*/ 
+.main_container1{
+  background-color: #f9e2e7;
+  display:block;
+  border:1px solid white;
+  height: 530px;
+  width: 300px;
+margin:0 auto;
+padding: 20px;
+margin-top: 70px;
+border-radius: 12px;
+box-shadow: 0.1px 0.1px 2px #ecebeb;
+}
+@keyframes bounce {
+  0% { transform: scale(1.05); }
+  
+}
+.main_container1 {
+  animation: bounce 1.5s infinite ease-in-out;
+}
+.plan1{
+  display: inline-block;
+  }
+  
+.plan1 p {
+  display: inline-block;
+  font-family: Monospace;
+  font-size: 15px;
+  
+}
+.price1 {
+    display: inline-block;
+}
+.price1 p {
+    display: inline-block;
+  font-size: 23px;
+  color: red;
+  font-weight: solid;
+  margin-top: 2px;
+  font-family: Arial;
+}
+.red {
+  
+  border: none;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    red,
+    red,
+    transparent
+  );
+  position: relative;
+}
+
+.blue {
+  
+  border: none;
+  height:2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    blue,
+    blue,
+    transparent
+  );
+  position: relative;
+}
+li {
+  padding: 15px;
+  font-size: 12px;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+i {
+  margin-right:10px;
+}
+.what1 {
+  display: inline-block;
+  margin-bottom: 30px;
+}
+.fa-solid.fa-web-awesome {
+  color: red;
+}
+.choose1 {
+  display: block;
+margin-left:20px;
+}
+.choose1 button {
+     background-color: red;
+   color: white;
+   font-weight: solid;
+   font-size: 12px;
+   width: 150px;
+   height: 60px;
+   border: 1px solid white;
+   border-radius: 15px 15px 0px 15px;
+}
+/* 1 year plan */
+
+
+.main_container2{
+  background-color: Black;
+  display:block;
+  border:1px solid white;
+  height: 530px;
+  width: 300px;
+margin:0 auto;
+padding: 20px;
+margin-top: 70px;
+border-radius: 12px;
+box-shadow: 0.1px 0.1px 2px #ecebeb;
+}
+@keyframes bounce {
+  0% { transform: scale(1.05); }
+  
+}
+.main_container2 {
+  animation: bounce 1.5s infinite ease-in-out;
+}
+.plan2{
+  display: inline-block;
+  }
+  
+.plan2 p {
+  display: inline-block;
+  font-family: Monospace;
+  font-size: 15px;
+  
+}
+.price2 {
+    display: inline-block;
+}
+.price2 p {
+    display: inline-block;
+  font-size: 23px;
+  color: red;
+  font-weight: solid;
+  margin-top: 2px;
+  font-family: Arial;
+}
+.red {
+  
+  border: none;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    red,
+    red,
+    transparent
+  );
+  position: relative;
+}
+
+.blue {
+  
+  border: none;
+  height:2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    blue,
+    blue,
+    transparent
+  );
+  position: relative;
+}
+li {
+  padding: 15px;
+  font-size: 12px;
+  
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+i {
+  margin-right:10px;
+}
+.what2 {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: white;
+}
+.fa-solid.fa-web-awesome {
+  color: red;
+}
+.choose2 {
+  display: block;
+margin-left:20px;
+}
+.choose2 button {
+     background-color: red;
+   color: white;
+   font-weight: solid;
+   font-size: 12px;
+   width: 150px;
+   height: 60px;
+   border: 1px solid white;
+   border-radius: 15px 15px 0px 15px;
+}
+.black li {
+  color: white;
+}
+.year {
+  color: white;
+}
+footer {
+  background-color:#f9e2e7 ;
+     text-align: center;
+     color: #d65555;
+     height: 50px;
+     text-align: center;
+   }
